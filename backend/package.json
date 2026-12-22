@@ -1,0 +1,25 @@
+{
+    "name": "nakhla-backend",
+    "version": "1.0.0",
+    "description": "Nakhla shisha shop API - wasl (receipts) with IQD and USD prices",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "nodemon server.js",
+        "db:setup": "node database/setup.js",
+        "db:check": "node database/check.js",
+        "db:reset": "node database/reset.js",
+        "db:audit": "node database/audit.js",
+        "db:migrate": "node database/migrate.js",
+        "test": "node tests/returns.test.js && node tests/flow.test.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.5",
+        "express": "^4.19.2",
+        "pg": "^8.11.0"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.0"
+    }
+}
